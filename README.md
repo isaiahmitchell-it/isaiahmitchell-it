@@ -4,8 +4,15 @@
 
 - <b>Windows Projects</b>
   - [Performance Troubleshooting](https://github.com/isaiahmitchell-it/it-support-portfolio/blob/main/windows/performance-analysis.md)
+  - [Network Connectivity Diagnostics](https://github.com/isaiahmitchell-it/it-support-portfolio/blob/main/windows/network-connectivity-diagnostics.md)
+  - [Application Error Investigation](https://github.com/isaiahmitchell-it/it-support-portfolio/blob/main/windows/application-error-investigation.md)
+  - [Print Spooler Service Troubleshooting](https://github.com/isaiahmitchell-it/it-support-portfolio/blob/main/windows/print-spooler-service-troubleshooting.md)
+  - [Local User Account Management & Password Reset](https://github.com/isaiahmitchell-it/it-support-portfolio/blob/main/windows/local-user-account-management.md)
+  - [Windows Update Troubleshooting](https://github.com/isaiahmitchell-it/it-support-portfolio/blob/main/windows/windows-update-troubleshooting.md)
 - <b>Linux Projects</b>
-  - [Image Analysis Middleware](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(Potentially NSFW)</b></i>
+  - [Linux User Account Lock and Unlock Troubleshooting](https://github.com/isaiahmitchell-it/it-support-portfolio/blob/main/linux/user-account-lock-unlock.md)
+  - [Linux File Permission Troubleshooting](https://github.com/isaiahmitchell-it/it-support-portfolio/blob/main/linux/file-permissions-troubleshooting.md)
+  - [Linux Service Management Troubleshooting](https://github.com/isaiahmitchell-it/it-support-portfolio/blob/main/linux/service-management-troubleshooting.md)
 
 
 
